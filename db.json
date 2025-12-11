@@ -1,0 +1,28 @@
+{
+  "chats": [
+    {
+      "id": "1",
+      "name": "General Chat",
+      "description": "Chat with everyone",
+      "isGroup": true,
+      "createdAt": "2025-01-01T10:00:00.000Z",
+      "updatedAt": "2025-12-05T13:33:53.404Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "1",
+      "chatId": 1,
+      "senderName": "System",
+      "text": "Welcome to QuickChat!",
+      "createdAt": "2025-01-01T10:05:00.000Z"
+    },
+    {
+      "id": "6ef6",
+      "chatId": 1,
+      "senderName": "kiranmai",
+      "text": "hii hello",
+      "createdAt": "2025-12-05T13:33:53.404Z"
+    }
+  ]
+}
